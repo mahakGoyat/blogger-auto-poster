@@ -1,5 +1,5 @@
 {
-  "postCount": 121,
+  "postCount": 122,
   "publishedTitles": [
     "What is an ATS‑Friendly Resume and Why Do Recruiters Use It?",
     "How to Pass ATS Screening When You Apply for a Job",
@@ -121,10 +121,11 @@
     "How to Prepare for a Panel Interview",
     "How to Research a Company Before a Networking Call",
     "A realistic 60‑day job search plan for freshers",
-    "How to Add a QR Code to Your Resume for Quick Portfolio Access"
+    "How to Add a QR Code to Your Resume for Quick Portfolio Access",
+    "What ATS Keywords Matter for Product Manager Roles"
   ],
-  "lastPublishedAt": "2026-12-07T13:56:05.398Z",
-  "lastPublishedUrl": "https://resumeatsguide.blogspot.com/2026/12/how-to-add-qr-code-to-your-resume-for.html",
+  "lastPublishedAt": "2026-12-08T02:27:02.122Z",
+  "lastPublishedUrl": "https://resumeatsguide.blogspot.com/2026/12/what-ats-keywords-matter-for-product.html",
   "usedImageIds": [
     2785863,
     8441683,
@@ -246,6 +247,7 @@
     2422466,
     2562361,
     5224081,
-    3970681
+    3970681,
+    3233653
   ]
 }
