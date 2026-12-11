@@ -1,5 +1,5 @@
 {
-  "postCount": 128,
+  "postCount": 129,
   "publishedTitles": [
     "What is an ATS‑Friendly Resume and Why Do Recruiters Use It?",
     "How to Pass ATS Screening When You Apply for a Job",
@@ -128,10 +128,11 @@
     "What is the Best LinkedIn Banner Image for Job Seekers",
     "How to Write a Cover Letter for a Career Change to UX Design",
     "Why Recruiters Skim the First 3 Bullet Points on a Resume",
-    "How to Format Certifications for an Engineering Resume"
+    "How to Format Certifications for an Engineering Resume",
+    "What ATS Filters Look for in a Data Science Project Description"
   ],
-  "lastPublishedAt": "2026-12-11T06:03:11.159Z",
-  "lastPublishedUrl": "https://resumeatsguide.blogspot.com/2026/12/how-to-format-certifications-for.html",
+  "lastPublishedAt": "2026-12-11T19:55:04.329Z",
+  "lastPublishedUrl": "https://resumeatsguide.blogspot.com/2026/12/what-ats-filters-look-for-in-data.html",
   "usedImageIds": [
     2785863,
     8441683,
@@ -260,6 +261,7 @@
     2157993,
     1837238,
     2918332,
-    5106057
+    5106057,
+    385348
   ]
 }
