@@ -1,5 +1,5 @@
 {
-  "postCount": 142,
+  "postCount": 143,
   "publishedTitles": [
     "What is an ATS‑Friendly Resume and Why Do Recruiters Use It?",
     "How to Pass ATS Screening When You Apply for a Job",
@@ -142,10 +142,11 @@
     "Why Adding a Professional Headline on LinkedIn Matters for Recruiters",
     "How to Create a Resume That Passes Both ATS and Human Review",
     "What Soft‑Skill Keywords Are Most Searched by HR Software",
-    "How to Reference a Published Paper on a Research Resume"
+    "How to Reference a Published Paper on a Research Resume",
+    "Why You Should Avoid Tables in an ATS‑Friendly Resume"
   ],
-  "lastPublishedAt": "2026-12-17T18:00:00.608Z",
-  "lastPublishedUrl": "https://resumeatsguide.blogspot.com/2026/12/how-to-reference-published-paper-on.html",
+  "lastPublishedAt": "2026-12-18T09:54:10.000Z",
+  "lastPublishedUrl": "https://resumeatsguide.blogspot.com/2026/12/why-you-should-avoid-tables-in.html",
   "usedImageIds": [
     2785863,
     8441683,
@@ -287,6 +288,7 @@
     10491765,
     2635036,
     1864718,
-    2779139
+    2779139,
+    2860799
   ]
 }
