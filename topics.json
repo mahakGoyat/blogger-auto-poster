@@ -777,7 +777,7 @@
   {
     "id": "t156",
     "title": "How to list hackathon wins on a tech resume effectively",
-    "used": false
+    "used": true
   },
   {
     "id": "t157",
@@ -867,6 +867,251 @@
   {
     "id": "t174",
     "title": "How to convey cross‑functional collaboration on a single line",
+    "used": false
+  },
+  {
+    "id": "t175",
+    "title": "How to craft a resume headline that grabs recruiter attention",
+    "used": false
+  },
+  {
+    "id": "t176",
+    "title": "What ATS keywords should a product designer include in their CV",
+    "used": false
+  },
+  {
+    "id": "t177",
+    "title": "Why does LinkedIn profile completeness affect job offers",
+    "used": false
+  },
+  {
+    "id": "t178",
+    "title": "How to showcase remote collaboration tools on a tech resume",
+    "used": false
+  },
+  {
+    "id": "t179",
+    "title": "What is the best way to list patents on a scientific resume",
+    "used": false
+  },
+  {
+    "id": "t180",
+    "title": "How to write a cover letter that highlights industry certifications",
+    "used": false
+  },
+  {
+    "id": "t181",
+    "title": "Why customizing your LinkedIn URL boosts SEO for recruiters",
+    "used": false
+  },
+  {
+    "id": "t182",
+    "title": "How to use numbers in a customer success resume without exaggeration",
+    "used": false
+  },
+  {
+    "id": "t183",
+    "title": "What ATS filters flag resumes with excessive white space",
+    "used": false
+  },
+  {
+    "id": "t184",
+    "title": "How to translate freelance gig descriptions into ATS‑friendly bullet points",
+    "used": false
+  },
+  {
+    "id": "t185",
+    "title": "Why adding a short “key achievements” section improves resume scans",
+    "used": false
+  },
+  {
+    "id": "t186",
+    "title": "How to optimize a resume for a bilingual marketing role",
+    "used": false
+  },
+  {
+    "id": "t187",
+    "title": "What LinkedIn skill endorsements are weighted most by hiring managers",
+    "used": false
+  },
+  {
+    "id": "t188",
+    "title": "How to write a concise resume summary for senior finance professionals",
+    "used": false
+  },
+  {
+    "id": "t189",
+    "title": "Why a professional email signature can influence recruiter perception",
+    "used": false
+  },
+  {
+    "id": "t190",
+    "title": "How to incorporate a portfolio link without breaking ATS parsing",
+    "used": false
+  },
+  {
+    "id": "t191",
+    "title": "What are the top soft‑skill keywords for project management resumes",
+    "used": false
+  },
+  {
+    "id": "t192",
+    "title": "How to explain a short employment gap in a cover letter effectively",
+    "used": false
+  },
+  {
+    "id": "t193",
+    "title": "Why using plain text instead of tables matters for ATS readability",
+    "used": false
+  },
+  {
+    "id": "t194",
+    "title": "How to tailor a resume for a contract‑to‑hire position",
+    "used": false
+  },
+  {
+    "id": "t195",
+    "title": "What LinkedIn banner ideas convey professionalism for job seekers",
+    "used": false
+  },
+  {
+    "id": "t196",
+    "title": "How to present a career transition from sales to data analysis on a resume",
+    "used": false
+  },
+  {
+    "id": "t197",
+    "title": "Why a clear “availability” note can speed up recruiter response",
+    "used": false
+  },
+  {
+    "id": "t198",
+    "title": "How to highlight leadership in a non‑managerial research role",
+    "used": false
+  },
+  {
+    "id": "t199",
+    "title": "Why including a brief “tech stack” line can boost developer resume scores",
+    "used": false
+  },
+  {
+    "id": "t200",
+    "title": "How to structure a resume for a dual‑role (e.g., analyst‑writer) position",
+    "used": false
+  },
+  {
+    "id": "t201",
+    "title": "What LinkedIn groups are most active for cybersecurity job leads",
+    "used": false
+  },
+  {
+    "id": "t202",
+    "title": "How to list short‑term project contracts without confusing ATS parsers",
+    "used": false
+  },
+  {
+    "id": "t203",
+    "title": "How to quantify volunteer impact for a nonprofit fundraising resume",
+    "used": false
+  },
+  {
+    "id": "t204",
+    "title": "What ATS terms trigger automatic rejection for entry‑level legal roles",
+    "used": false
+  },
+  {
+    "id": "t205",
+    "title": "How to write a cover letter that references a recent company news article",
+    "used": false
+  },
+  {
+    "id": "t206",
+    "title": "Why adding a QR code to a printed resume can impress hiring managers",
+    "used": false
+  },
+  {
+    "id": "t207",
+    "title": "How to showcase continuous learning with micro‑credentials on a resume",
+    "used": false
+  },
+  {
+    "id": "t208",
+    "title": "What LinkedIn “Featured” media types generate the most profile views",
+    "used": false
+  },
+  {
+    "id": "t209",
+    "title": "How to phrase career gaps caused by military service in a resume",
+    "used": false
+  },
+  {
+    "id": "t210",
+    "title": "Why a concise “core competencies” list improves ATS keyword density",
+    "used": false
+  },
+  {
+    "id": "t211",
+    "title": "How to format a resume for a senior UX researcher without using columns",
+    "used": false
+  },
+  {
+    "id": "t212",
+    "title": "What ATS algorithms prioritize in a resume for supply chain positions",
+    "used": false
+  },
+  {
+    "id": "t213",
+    "title": "Why using action verbs in the past tense matters for senior roles",
+    "used": false
+  },
+  {
+    "id": "t214",
+    "title": "How to embed a short video intro link in a digital marketing resume",
+    "used": false
+  },
+  {
+    "id": "t215",
+    "title": "What LinkedIn recommendation length correlates with higher recruiter trust",
+    "used": false
+  },
+  {
+    "id": "t216",
+    "title": "How to reflect remote work productivity metrics on a sales resume",
+    "used": false
+  },
+  {
+    "id": "t217",
+    "title": "Why removing personal pronouns from a resume can increase ATS match rate",
+    "used": false
+  },
+  {
+    "id": "t218",
+    "title": "How to list language proficiency using CEFR levels on an international resume",
+    "used": false
+  },
+  {
+    "id": "t219",
+    "title": "What ATS‑friendly file naming conventions avoid duplicate detection",
+    "used": false
+  },
+  {
+    "id": "t220",
+    "title": "How to craft a LinkedIn summary that tells a compelling career story in 150 words",
+    "used": false
+  },
+  {
+    "id": "t221",
+    "title": "Why aligning resume section order with job description improves recruiter scan",
+    "used": false
+  },
+  {
+    "id": "t222",
+    "title": "How to write a cover letter that demonstrates cultural fit for a startup",
+    "used": false
+  },
+  {
+    "id": "t223",
+    "title": "What keywords should a sustainability analyst include to pass ATS filters",
     "used": false
   }
 ]
